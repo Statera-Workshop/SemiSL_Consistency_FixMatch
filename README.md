@@ -1,3 +1,10 @@
+<!-- PAI-SG-LINKS:BEGIN -->
+## Project Links
+
+- [Project Portal](https://statera-workshop.github.io/#repo-semisl_consistency_fixmatch)
+- [Statera Workshop Portal](https://statera-workshop.github.io/)
+<!-- PAI-SG-LINKS:END -->
+
 # SemiSL_Consistency_FixMatch
 
 **FixMatch semi-supervised classification on Crop36 (FashionLetters36) - PAI-SG SemiSL**
