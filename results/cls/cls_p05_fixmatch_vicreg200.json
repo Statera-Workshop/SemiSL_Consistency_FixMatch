@@ -2,7 +2,7 @@
  "tag": "cls_p05_fixmatch_vicreg200",
  "method": "fixmatch",
  "ratio": "p05",
- "init": "/home/minsoogo/SSL_Wave1b/runs/ssl_vicreg/backbone_e200.pth",
+ "init": "~/SSL_Wave1b/runs/ssl_vicreg/backbone_e200.pth",
  "steps": 10000,
  "labeled_images": 205,
  "labeled_crops": 1340,

@@ -1,4 +1,4 @@
-2026-11-10 05:47:21  start cls_p10_supervised_vicreg200: method supervised, ratio p10 (410 labeled images, 2653 labeled crops, 26716 unlabeled crops), init /home/minsoogo/SSL_Wave1b/runs/ssl_vicreg/backbone_e200.pth, steps 10000, batch 64 + 0 unlabeled, device cuda
+2026-11-10 05:47:21  start cls_p10_supervised_vicreg200: method supervised, ratio p10 (410 labeled images, 2653 labeled crops, 26716 unlabeled crops), init ~/SSL_Wave1b/runs/ssl_vicreg/backbone_e200.pth, steps 10000, batch 64 + 0 unlabeled, device cuda
 2026-11-10 05:47:43  step 1000/10000 loss 0.0598  lr 0.0297 EMA test top1 0.8788 macro F1 0.8763 (0.4 min)
 2026-11-10 05:48:03  step 2000/10000 loss 0.0217  lr 0.0289 EMA test top1 0.8892 macro F1 0.8862 (0.7 min)
 2026-11-10 05:48:23  step 3000/10000 loss 0.0021  lr 0.0275 EMA test top1 0.8928 macro F1 0.8903 (1.0 min)

@@ -2,7 +2,7 @@
  "tag": "cls_p10_supervised_vicreg200",
  "method": "supervised",
  "ratio": "p10",
- "init": "/home/minsoogo/SSL_Wave1b/runs/ssl_vicreg/backbone_e200.pth",
+ "init": "~/SSL_Wave1b/runs/ssl_vicreg/backbone_e200.pth",
  "steps": 10000,
  "labeled_images": 410,
  "labeled_crops": 2653,

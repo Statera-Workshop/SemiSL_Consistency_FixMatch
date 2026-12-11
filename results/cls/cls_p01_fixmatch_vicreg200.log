@@ -1,4 +1,4 @@
-2026-11-10 09:17:47  start cls_p01_fixmatch_vicreg200: method fixmatch, ratio p01 (41 labeled images, 258 labeled crops, 26716 unlabeled crops), init /home/minsoogo/SSL_Wave1b/runs/ssl_vicreg/backbone_e200.pth, steps 10000, batch 64 + 448 unlabeled, device cuda
+2026-11-10 09:17:47  start cls_p01_fixmatch_vicreg200: method fixmatch, ratio p01 (41 labeled images, 258 labeled crops, 26716 unlabeled crops), init ~/SSL_Wave1b/runs/ssl_vicreg/backbone_e200.pth, steps 10000, batch 64 + 448 unlabeled, device cuda
 2026-11-10 09:21:42  step 1000/10000 loss 0.1025 mask 0.826 lr 0.0297 EMA test top1 0.7819 macro F1 0.7670 (3.9 min)
 2026-11-10 09:25:36  step 2000/10000 loss 0.0766 mask 0.895 lr 0.0289 EMA test top1 0.7937 macro F1 0.7755 (7.8 min)
 2026-11-10 09:29:28  step 3000/10000 loss 0.0771 mask 0.904 lr 0.0275 EMA test top1 0.7822 macro F1 0.7608 (11.7 min)
